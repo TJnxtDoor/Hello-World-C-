@@ -1,0 +1,14 @@
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.GeneratedMSBuildEditorConfig.editorconfig
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.AssemblyInfoInputs.cache
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.AssemblyInfo.cs
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.csproj.CoreCompileInputs.cache
+/home/nextdoor/Documents/GitHub/C--Test/bin/Debug/net8.0/C--Test
+/home/nextdoor/Documents/GitHub/C--Test/bin/Debug/net8.0/C--Test.deps.json
+/home/nextdoor/Documents/GitHub/C--Test/bin/Debug/net8.0/C--Test.runtimeconfig.json
+/home/nextdoor/Documents/GitHub/C--Test/bin/Debug/net8.0/C--Test.dll
+/home/nextdoor/Documents/GitHub/C--Test/bin/Debug/net8.0/C--Test.pdb
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.dll
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/refint/C--Test.dll
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.pdb
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/C--Test.genruntimeconfig.cache
+/home/nextdoor/Documents/GitHub/C--Test/obj/Debug/net8.0/ref/C--Test.dll
